@@ -1,0 +1,8 @@
+project: savantenvs/vvdec
+target: vvdecapp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/vvdecapp/testsuite
+cmds:
+  - cmd: /mayhem/vvdecapp -b @@ -o /dev/null -t 1 -v 0
+    timeout: 30
